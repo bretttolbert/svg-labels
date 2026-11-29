@@ -12,6 +12,7 @@ Misc. SVG labels that I have created
 - Lately I've discovered that AI coding assistants (in VSCode) are very useful for quickly and easily crafting SVG graphics such as labels from source.
 - I find this preferable to ugly AI-generated raster labels, while being equally convenient.
 - I started with a DYMO® label maker, but the labels are too small and text-only. I've grown to prefer large graphic labels with icons and such, as they are easier to spot in my cluttered spaces.
+- I use a Brother MFC-J1010DW inkjet printer and [full-size glossy sticker paper sheets](https://www.amazon.com/dp/B09ZBKC894)
 - Sharing in case anyone else finds these labels useful, and to promote this technique (using AI coding assistants to accelerate developing SVG labels from source)
 
 # Labels
