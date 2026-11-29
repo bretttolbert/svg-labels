@@ -22,3 +22,4 @@ Misc. SVG labels that I have created
 
 - [MetricImperial](./MetricImperial/) - labels for my toolboxes of wrenches and sockets (the blue toolbox is metric, the red toolbox is imperial)
 - [O-Rings](./O-Rings/) - labels for a set of replacement o-rings for gas cans
+- [USBCables](./USBCables/) - labels for my box of misc. USB cables
