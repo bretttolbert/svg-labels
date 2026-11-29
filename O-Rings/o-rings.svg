@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <defs>
+    <style>
+      .ink { fill: #000000; }
+      .line { fill: none; stroke: #d62828; stroke-linecap: round; stroke-linejoin: round; }
+      .orange { fill: #e87524; }
+      .type { font-family: Arial, Helvetica, sans-serif; font-weight: 800; }
+    </style>
+  </defs>
+
+  <rect width="1024" height="500" fill="#ffffff"/>
+  <rect x="16" y="16" width="992" height="468" rx="26" fill="none" stroke="#000000" stroke-width="12"/>
+
+  <g aria-label="Gas can illustration">
+    <path d="M149 168l34-53q6-10 18-10h76q12 0 19 10l24 31h20q12 0 12 13v217q0 16-16 16H145q-16 0-16-16V184q0-14 14-16z" fill="#d62828" class="line" stroke-width="14"/>
+    <path d="M188 127h60q9 0 14 8l12 18h-99l7-18q2-8 6-8z" fill="#ffffff" class="line" stroke-width="9"/>
+    <path d="M157 197v159m174-157v166" fill="none" stroke="#f16a62" stroke-width="7" stroke-linecap="round"/>
+    <path d="M177 249h127" fill="none" stroke="#a51d24" stroke-width="8" stroke-linecap="round"/>
+    <path d="M309 145l31-47" fill="none" stroke="#d62828" stroke-width="34" stroke-linecap="round"/>
+    <path d="M309 145l31-47" fill="none" stroke="#ffd43b" stroke-width="23" stroke-linecap="round"/>
+    <path d="M293 137h29v26q0 7-7 7h-15q-7 0-7-7z" fill="#171717" stroke="#d62828" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M296 145h23m-23 8h23m-23 8h23" fill="none" stroke="#555555" stroke-width="3"/>
+    <path d="M151 392v12m173-12v12" class="line" stroke-width="14"/>
+  </g>
+
+  <g aria-label="O-ring illustration">
+    <ellipse cx="399" cy="365" rx="31" ry="22" fill="none" stroke="#e87524" stroke-width="13"/>
+    <ellipse cx="399" cy="365" rx="31" ry="22" fill="none" stroke="#d62828" stroke-width="4"/>
+  </g>
+
+  <g class="type" text-anchor="start">
+    <text x="452" y="139" font-size="31" letter-spacing="5" fill="#000000">REPLACEMENT SEALS</text>
+    <text x="448" y="258" font-size="104" letter-spacing="-3" class="ink">O-RINGS</text>
+    <rect x="449" y="294" width="493" height="92" rx="14" class="orange"/>
+    <text x="478" y="359" font-size="49" letter-spacing="1.5" fill="#ffffff">FOR GAS CANS</text>
+    <text x="452" y="430" font-size="22" letter-spacing="3" class="ink">A SIMPLE SEAL FOR YOUR GAS CAN</text>
+  </g>
+</svg>
