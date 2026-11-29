@@ -1,2 +1,19 @@
 # svg-labels
+
 Misc. SVG labels that I have created
+
+# Context
+
+- I appreciate the SVG format. 
+- Vector graphics have many advantages over raster graphics, e.g. scalable without any loss of quality.
+- SVG is based on XML, so it an inherently open format that is easily modifiable.
+- As a software developer, I've always preferred hand-crafting SVG files from source to using tools like Photoshop or Inkscape.
+- I have accumulated a lot stuff so it has become imperative to organize and label it.
+- Lately I've discovered that AI coding assistants (in VSCode) are very useful for quickly and easily crafting SVG graphics such as labels from source.
+- I find this preferable to ugly AI-generated raster labels, while being equally convenient.
+- I started with a DYMO® label maker, but the labels are too small and text-only. I've grown to prefer large graphic labels with icons and such, as they are easier to spot in my cluttered spaces.
+- Sharing in case anyone else finds these labels useful, and to promote this technique (using AI coding assistants to accelerate developing SVG labels from source)
+
+# Labels
+
+- [MetricImperial](./MetricImperial/MetricImperial.svg) - labels for my toolboxes of wrenches and sockets (the blue toolbox is metric, the red toolbox is imperial)
