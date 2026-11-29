@@ -13,6 +13,7 @@ Misc. SVG labels that I have created
 - I find this preferable to ugly AI-generated raster labels, while being equally convenient.
 - I started with a DYMO® label maker, but the labels are too small and text-only. I've grown to prefer large graphic labels with icons and such, as they are easier to spot in my cluttered spaces.
 - I use a Brother MFC-J1010DW inkjet printer and [full-size glossy sticker paper sheets](https://www.amazon.com/dp/B09ZBKC894)
+- I use Gimp to rasterize and print the SVG files at 300 pixels per inch
 - Sharing in case anyone else finds these labels useful, and to promote this technique (using AI coding assistants to accelerate developing SVG labels from source)
 
 # Labels
