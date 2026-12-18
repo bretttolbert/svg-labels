@@ -1,34 +1,59 @@
 # svg-labels
 
-Misc. SVG labels that I have created
+A public collection of printable SVG labels for tools and supplies around my workshop and home.
 
-# Context
+The collection grew out of a simple organization problem: I kept buying duplicate tools and supplies because I could not find what I already owned. GitHub Copilot in VS Code helped turn that problem into a source-controlled graphics workflow for making labels that are easy to spot and easy to revise.
 
-- I appreciate the SVG format. 
-- Vector graphics have many advantages over raster graphics, e.g. scalable without any loss of quality.
-- SVG is based on XML, so it an inherently open format that is easily modifiable.
-- As a software developer, I've always preferred hand-crafting SVG files from source to using tools like Photoshop or Inkscape.
-- I have accumulated a lot stuff so it has become imperative to organize and label it.
-    - Tired of accidentally buying things I don't need because I can't find what I already have.
-- Lately I've discovered that AI coding assistants (in VSCode) are very useful for quickly and easily crafting SVG graphics such as labels from source.
-- Additionally, AI coding assistants can trace SVG files from existing raster graphics (preferably black and white images).
-- I find this preferable to ugly AI-generated raster labels, while being equally convenient.
-- I started with a DYMO® label maker, but the labels are too small and text-only. I've grown to prefer large graphic labels with icons and such, as they are easier to spot in my cluttered spaces.
-- I use a Brother MFC-J1010DW inkjet printer and [full-size glossy sticker paper sheets](https://www.amazon.com/dp/B09ZBKC894)
-    - As an alternative to sticker paper, another technique I've developed for small items (e.g. o-rings) is to print labels on glossy paper and insert into gallon size Ziploc bags with magnets taped inside. Such labeled bags can be affixed to the railings of metal garage shelving.
-- I use Gimp to rasterize and print the SVG files at 300 pixels per inch
-- Sharing in case anyone else finds these labels useful, and to promote this technique (using AI coding assistants to accelerate developing SVG labels from source)
+Read the [background and workflow in my blog post](https://bretttolbert.github.io/dev/2026/12/03/svg-labels-with-copilot.html).
 
-# Labels
+![Metric and imperial toolbox label](./MetricImperial/MetricImperial.svg)
 
-- [MetricImperial](./MetricImperial/) - labels for my toolboxes of wrenches and sockets (the blue toolbox is metric, the red toolbox is imperial)
-- [SocketWrenches](./SocketWrenches/) - labels for my toolbox of socket wrenches, torque wrenches and accessories
-- [O-Rings](./O-Rings/) - labels for a set of replacement o-rings for gas cans
-- [USBCables](./USBCables/) - labels for box of misc. USB cables
-- [SewingKit](./SewingKit/) - labels for sewing kit
+## Why SVG
 
-# License
+SVG is well suited to printable labels:
 
-Original material in this repository is dedicated to the public domain under
-[CC0 1.0 Universal](./LICENSE), to the extent the contributors have the rights
-to do so. Third-party material may be subject to separate rights and terms.
+- Text and shapes remain sharp at any size because the artwork is vector-based.
+- The XML source is human-readable and can be edited directly in a text editor or by an AI coding assistant.
+- Individual shapes, text, colors, alignment, and labels can be revised without degrading the rest of the image.
+- The source can be resized for different storage containers or shelving layouts.
+
+This is more convenient than hand-drawing every line and produces more predictable results than starting with AI-generated raster artwork. Copilot can also trace an existing black-and-white raster graphic into editable SVG paths when needed.
+
+## The label collection
+
+| Label set | SVG | Example |
+| --- | --- | --- |
+| [Metric and imperial toolboxes](./MetricImperial/) | [MetricImperial.svg](./MetricImperial/MetricImperial.svg) | [![Example](./MetricImperial/examples/example-usage.jpg)](./MetricImperial/examples/example-usage.jpg) |
+| [Socket wrenches and accessories](./SocketWrenches/) | [SocketWrenches.svg](./SocketWrenches/SocketWrenches.svg) | [![Example](./SocketWrenches/examples/example-usage.jpg)](./SocketWrenches/examples/example-usage.jpg) |
+| [Replacement O-rings](./O-Rings/) | [o-rings.svg](./O-Rings/o-rings.svg) | [![Example](./O-Rings/examples/example-usage.jpg)](./O-Rings/examples/example-usage.jpg) |
+| [USB cables](./USBCables/) | [USBCables.svg](./USBCables/USBCables.svg) | [![Example](./USBCables/examples/example-usage.jpg)](./USBCables/examples/example-usage.jpg) |
+| [Sewing kit](./SewingKit/) | [SewingKit.svg](./SewingKit/SewingKit.svg) | [![Example](./SewingKit/examples/example-usage.jpg)](./SewingKit/examples/example-usage.jpg) |
+
+Some directories include `.vscode` settings, source graphics, inspiration images, and variant files alongside the printable SVG.
+
+## AI-assisted workflow
+
+1. Describe the desired label, dimensions, text, icons, and visual hierarchy.
+2. Ask Copilot to generate an initial SVG implementation.
+3. Open the result in a browser or GIMP and inspect spacing and details.
+4. Request focused revisions to individual shapes, colors, labels, or alignment.
+5. Repeat until the graphic is readable and printable.
+
+The SVG source is the design, so this feedback loop stays precise and source-controlled. Raster tracing can be useful for a reference icon or existing symbol, preferably from a clean black-and-white image.
+
+## Printing
+
+My preferred setup is:
+
+- A Brother MFC-J1010DW inkjet printer
+- [Full-size glossy sticker paper sheets](https://www.amazon.com/dp/B09ZBKC894)
+- GIMP to rasterize and print the SVG at 300 pixels per inch
+- Cutting or separating the printed labels as needed
+
+For small items such as O-rings, I print the label on glossy paper, place it inside a gallon-size Ziploc bag, and tape magnets inside the bag. The labeled bags can then be attached to the railings of metal garage shelving.
+
+DYMO label makers offer only relatively small, text-oriented labels. Larger graphic labels with icons are much easier to spot in a cluttered garage or workshop.
+
+## License
+
+Original material in this repository is dedicated to the public domain under [CC0 1.0 Universal](./LICENSE), to the extent the contributors have the rights to do so. Third-party material may be subject to separate rights and terms.
